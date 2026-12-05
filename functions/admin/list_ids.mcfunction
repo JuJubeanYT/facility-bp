@@ -1,0 +1,1 @@
+execute as @a run tellraw @p {"rawtext":[{"selector":"@s"},{"text":" - "},{"score":{"name":"@s","objective":"id"}}]}
