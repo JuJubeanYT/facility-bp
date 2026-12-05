@@ -6,5 +6,6 @@ execute as @r[scores={id=0}] run function main/detected/first_join
 execute as @a at @s if block ~ ~ ~ ender_chest run function admin/spawn
 
 # Deaths
-execute as @a at @s unless score @n id = @s id run function main/detected/death
-execute as @a at @s if score @n id = @s id run tag @s remove dead
+tag @a add dead
+tag @e[type=player] remove dead
+execute as @a[tag=dead] run function main/detected/death
