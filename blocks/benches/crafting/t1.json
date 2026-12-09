@@ -1,0 +1,18 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "fc:crafting_bench_t1"
+		},
+		"components": {
+			"minecraft:display_name": "Crafting Bench - Tier 1",
+			"minecraft:crafting_table": {
+				"table_name": "Crafting Bench - Tier 1",
+				"grid_size": 3,
+				"crafting_tags": [
+					"crafting_t1"
+				]
+			}
+		}
+	}
+}
