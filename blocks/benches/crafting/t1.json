@@ -7,7 +7,7 @@
 		"components": {
 			"minecraft:display_name": "Crafting Bench - Tier 1",
 			"minecraft:crafting_table": {
-				"table_name": "Crafting Bench - Tier 1",
+				"table_name": "Tier 1 Crafting",
 				"grid_size": 3,
 				"crafting_tags": [
 					"crafting_t1"
