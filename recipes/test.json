@@ -4,6 +4,7 @@
 		"description": {
 			"identifier": "facility:test"
 		},
+		"group": "t1",
 		"tags": [
 			"crafting_t1"
 		],
