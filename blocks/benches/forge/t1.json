@@ -1,0 +1,18 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "facility:forge_t1"
+		},
+		"components": {
+			"minecraft:display_name": "Forge - Tier 1",
+			"minecraft:crafting_table": {
+				"table_name": "Tier 1 Forging",
+				"grid_size": 3,
+				"crafting_tags": [
+					"forge_t1"
+				]
+			}
+		}
+	}
+}
