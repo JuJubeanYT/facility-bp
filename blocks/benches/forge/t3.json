@@ -1,0 +1,22 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "facility:forge_t3",
+			"menu_category": {
+				"category": "items",
+				"group": "benches"
+			}
+		},
+		"components": {
+			"minecraft:display_name": "Forge - Tier 3",
+			"minecraft:crafting_table": {
+				"table_name": "Tier 3 Forging",
+				"grid_size": 3,
+				"crafting_tags": [
+					"forge_t3"
+				]
+			}
+		}
+	}
+}
